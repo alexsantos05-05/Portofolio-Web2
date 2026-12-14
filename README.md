@@ -35,20 +35,30 @@ Este projeto permite dar a conhecer um pouco sobre mim, as tecnologias que domin
 Portfolio/
 │
 ├── index.html
+|
+├── projetos.html
 │
+├──sobre.html
+|
 ├── css/
-│   └── style.css
-│
-├── js/
-│   └── script.js
-│
+│   └── index.css
+│   └── projetos.css
+|   └── sobre.css
+├── Java Script/
+│   
 ├── images/
-│   ├── portfolio.png
-│   ├── projeto1.png
-│   ├── projeto2.png
-│   └── perfil.png
+│   ├── css.png
+│   ├── em-construcao.png
+│   ├── html.png
+│   └── javascript.png
+│   └── me.png
+│   └── mini_logo.png
+│   └── powerbi.png
+│   └── programacao.png
+│   └── sql.png
 │
 └── README.md
+
 ```
 
 ## Objetivo do projeto
