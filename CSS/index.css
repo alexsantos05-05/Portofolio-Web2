@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Irish+Grover&family=Love+Ya+Like+A+Sister&display=swap');
+.font-1 {
+font-family: "DynaPuff", system-ui;
+font-optical-sizing: auto;
+font-weight: 400;
+font-style: normal;
+font-variation-settings:
+    "wdth" 100;
+}
+
+.font-2 {
+font-family: "Irish Grover", system-ui;
+font-weight: 400;
+font-style: normal;
+}
+
+.font-3 {
+font-family: "Love Ya Like A Sister", cursive;
+font-weight: 400;
+font-style: normal;
+font-size: 100%;
+color: rgb(0, 0, 0);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+} 
+
+
+p {
+    color: black;
+}
+
+body{
+    background-color:rgb(31, 243, 243);
+    background: linear-gradient(to left, rgb(187, 187, 187), rgb(158, 216, 220) );
+}
+
+header{
+    background-color: rgb(255, 255, 255);
+    padding: 15px;
+    text-align: center;
+}
+
+.mini-logo{
+    height: 100px;
+    border-radius: 15%;
+    box-shadow: 10px 10px 15px rgb(0, 0, 0);
+}
+
+header h1{
+    padding-top: 10px;
+}
+
+main h2, main h3{
+    padding: 15px;
+    text-align: center;
+}
+
+h5 {
+    color: #000;
+}
+
+section{
+    margin-top: 50px;
+}
+
+.section-background-0{
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(158, 216, 220, 0.5) );
+}
+
+.section-background-1{
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.5), rgba(158, 216, 220, 0.5) );
+}
+
+.text-about{
+    width: 75%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 20px;
+}
+
+.text-about p {
+    text-align: left;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.card{
+    width: 100%;
+    background-color: rgba(201, 215, 210, 0.207);
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 0.1);
+    border-width: 1px;
+}
+
+.card-text{
+    font-family: "Love Ya Like A Sister";
+    font-size: 100%;
+    color: rgb(0, 0, 0);
+    text-align: left;
+}
+
+.card img{
+    width: 350px;
+}
+.carousel {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 20px;
+}
+
+.carousel-item{
+    width: 100%;
+    font-family: "Love Ya Like A Sister", cursive;
+    height: 450px;
+    object-fit: cover;
+}
+
+
+/* Adaptação para telemóveis */
+@media (max-width: 768px) {
+    .text-about {
+        width: 100%;
+    }
+}
+
+
